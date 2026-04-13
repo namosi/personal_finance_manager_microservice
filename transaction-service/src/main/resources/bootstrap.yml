@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: transaction-service
+  profiles:
+    active: dev
+  cloud:
+    config:
+      fail-fast: true
+      uri: ${CONFIG_SERVER_URI:http://localhost:8888}

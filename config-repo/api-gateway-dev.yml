@@ -1,0 +1,7 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+eureka:
+  instance:
+    prefer-ip-address: true

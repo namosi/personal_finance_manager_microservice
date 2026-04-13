@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: transaction-service
+  cloud:
+    config:
+      enabled: false
+    discovery:
+      enabled: false
+  main:
+    allow-bean-definition-overriding: true
+  datasource:
+    url: jdbc:h2:mem:transaction-test;DB_CLOSE_DELAY=-1
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  zipkin:
+    tracing:
+      endpoint: http://localhost:9411/api/v2/spans
+eureka:
+  client:
+    enabled: false
+management:
+  tracing:
+    enabled: false

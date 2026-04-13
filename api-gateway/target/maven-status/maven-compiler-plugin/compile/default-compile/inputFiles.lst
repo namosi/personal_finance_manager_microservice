@@ -1,0 +1,6 @@
+/Users/nagelamorais/Desktop/Microservices Architecture/api-gateway/src/main/java/manager/gateway/security/JwtService.java
+/Users/nagelamorais/Desktop/Microservices Architecture/api-gateway/src/main/java/manager/gateway/config/GatewaySecurityConfig.java
+/Users/nagelamorais/Desktop/Microservices Architecture/api-gateway/src/main/java/manager/gateway/security/JwtAuthenticationFilter.java
+/Users/nagelamorais/Desktop/Microservices Architecture/api-gateway/src/main/java/manager/gateway/ApiGatewayApplication.java
+/Users/nagelamorais/Desktop/Microservices Architecture/api-gateway/src/main/java/manager/gateway/security/CorrelationIdFilter.java
+/Users/nagelamorais/Desktop/Microservices Architecture/api-gateway/src/main/java/manager/gateway/controller/AuthController.java

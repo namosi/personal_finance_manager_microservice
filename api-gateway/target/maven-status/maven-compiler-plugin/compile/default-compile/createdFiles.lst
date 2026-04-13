@@ -1,0 +1,8 @@
+manager/gateway/controller/AuthController.class
+manager/gateway/security/JwtService.class
+manager/gateway/security/JwtService$JwtPrincipal.class
+manager/gateway/ApiGatewayApplication.class
+manager/gateway/security/JwtAuthenticationFilter.class
+manager/gateway/config/GatewaySecurityConfig.class
+manager/gateway/security/CorrelationIdFilter.class
+manager/gateway/controller/AuthController$TokenResponse.class
